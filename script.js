@@ -146,7 +146,7 @@ window.processCheckout = async function() {
         cart = [];
         
         // 6. Teleport user to the Confirmation Page
-        window.location.href = "success.html";
+        window.location.href = "https://buy.stripe.com/test_4gMdR9ckgbDd91177s33W00";
 
     } catch (error) {
         alert("Database Error: " + error.message);
