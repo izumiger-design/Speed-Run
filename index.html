@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Kicks | Running Shoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Velocity Kicks</div>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        
+        <div id="auth-container" style="max-width: 400px; margin: 80px auto 20px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center;">
+            
+            <div id="login-register-forms">
+                <h2>Welcome</h2>
+                <input type="email" id="email-input" placeholder="Email Address" style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px;">
+                <input type="password" id="password-input" placeholder="Password (min 6 chars)" style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px;">
+                
+                <button onclick="loginUser()" style="background-color: #1a1a1a; color: white; width: 100%; padding: 12px; margin-bottom: 10px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">Log In</button>
+                <button onclick="registerNewUser()" style="background-color: #ff4500; color: white; width: 100%; padding: 12px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">Sign Up</button>
+            </div>
+
+            <div id="logged-in-view" style="display: none;">
+                <h3 id="user-greeting">Welcome!</h3>
+                <p>You are ready to shop securely.</p>
+                <button onclick="logoutUser()" style="background-color: #dc3545; color: white; width: 100%; padding: 10px; margin-top: 15px; border: none; border-radius: 5px; cursor: pointer;">Log Out</button>
+            </div>
+
+        </div>
+
+        <section class="hero">
+            <h1>Find Your Fast.</h1>
+            <p>Premium running shoes for every terrain and distance.</p>
+        </section>
+
+        <section class="products" id="product-grid">
+            </section>
+    </main>
+
+    <div id="cart-modal" class="cart-hidden">
+        <div class="cart-content">
+            <span class="close-btn" onclick="toggleCart()">✖ Close</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-total">
+                <h3>Total: $<span id="total-price">0.00</span></h3>
+            </div>
+            <button class="checkout-btn" onclick="processCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
